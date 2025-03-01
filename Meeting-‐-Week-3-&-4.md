@@ -1,5 +1,3 @@
-##**Meeting - Week 3 & 4**
-
 Junior:
 - Handle CI integration and small tests
 
