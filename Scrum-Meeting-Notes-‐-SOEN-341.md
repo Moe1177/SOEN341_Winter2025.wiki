@@ -43,3 +43,42 @@ Mohamad:
 To make Husky work:
 - You need to commit your things through the terminal not the interface of your IDE
 - You need to install maven to your device (Ask ChatGPT how to install Maven)
+
+
+# Meeting - Week 5 & 6
+Junior:
+- Start working on some backend code for promoting users to admins in specific channels
+
+Fouad and Youssef:
+- Add small frontend components to allow people to logout, join channels and connect it with the backend
+
+Tristan:
+- Fix the configuration files for Tailwind CSS and global CSS to allow deployment for the frontend
+
+Mijan:
+- Store JWT token in the cookies when logging in the frontend
+
+Mohamad:
+- Finish up integrating direct messaging to make it work seamlessly
+- Finish properly displaying all channels upon creation and new message sending
+- Deploy backend using Docker to make it easier to test new things out
+
+
+# Meeting - Week 7 & 8
+Junior:
+- Create the architecture diagram for Sprint 3 and continue working on backend code for promoting admins
+
+Fouad and Youssef:
+- Continue making some UI changes to the chat page to make it look nicer
+
+Tristan:
+- Continue fixing the Tailwind and CSS configuration files
+- Refactor code to remove files that are not in use
+
+Mijan:
+- Store JWT token in the cookies when logging in the frontend
+- Test that everything works
+
+Mohamad:
+- Display the members of each channel and allow admins to promote users and integrate with the backend
+- Fix issue with displaying users you already have direct messages with
