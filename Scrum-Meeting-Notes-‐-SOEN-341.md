@@ -82,3 +82,40 @@ Mijan:
 Mohamad:
 - Display the members of each channel and allow admins to promote users and integrate with the backend
 - Fix issue with displaying users you already have direct messages with
+
+
+# Meeting - Week 9 & 10
+Junior:
+- Create the architecture diagram for Sprint 4, add the chatbot in the diagram
+
+Fouad and Youssef:
+- Fix some frontend bugs to make UX and UI better
+
+Tristan:
+- Fix a bug in the frontend (hamburger menu when scrolling)
+
+Mijan:
+- Work on sending attachments and media
+
+Mohamad:
+- Finish up and test out the implementation of the AI chatbot
+
+
+# Meeting - Week 11 & 12
+Junior:
+- Create unit tests for most service classes in the backend
+- Add running unit tests in the CI/CD pipeline
+
+Fouad and Youssef:
+- Help Junior with implementing unit tests do tests for Controller classes
+
+Tristan:
+- Test out the frontend to make sure everything is clean and works well enough
+
+Mijan:
+- Test the attachment sending feature
+- Fix bug when trying to download an attachment
+
+Mohamad:
+- Make sure all new features are deployed to both the frontend and the backend
+- Start preparing the presentation and share it with team
